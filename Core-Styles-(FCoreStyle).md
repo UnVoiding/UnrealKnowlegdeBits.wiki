@@ -107,10 +107,11 @@ SmallTextSize = 8
 "ErrorReporting.WarningBackgroundColor" -> FLinearColor(0.828f, 0.364f, 0.003f);
 "ErrorReporting.ForegroundColor" -> FLinearColor::White;
 
+// Cursor icons
 "SoftwareCursor_Grab" -> FSlateImageBrush("{RootSearchDir}/Icons/cursor_grab", Icon16x16);
 "SoftwareCursor_CardinalCross" -> FSlateImageBrush("{RootSearchDir}/Icons/cursor_cardinal_cross", Icon24x24);
 
-	// Common icons
+// Common icons
 "TrashCan" -> FSlateImageBrush("{RootSearchDir}/Icons/TrashCan", FVector2D(64, 64));
 "TrashCan_Small" -> FSlateImageBrush("{RootSearchDir}/Icons/TrashCan_Small", FVector2D(18, 18));
 
