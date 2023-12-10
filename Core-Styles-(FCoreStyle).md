@@ -101,6 +101,7 @@ SmallTextSize = 8
 		.SetNormalPadding(FMargin(0.0f, 0.0f, 0.0f, 1.0f))
 		.SetPressedPadding(FMargin(0.0f, 1.0f, 0.0f, 0.0f));
 
+// Error Reporting
 "ErrorReporting.Box" -> FSlateBoxBrush("{RootSearchDir}/Common/TextBlockHighlightShape", FMargin(3.f / 8.f));
 "ErrorReporting.EmptyBox" -> FSlateBoxBrush("{RootSearchDir}/Common/TextBlockHighlightShape_Empty", FMargin(3.f / 8.f));
 "ErrorReporting.BackgroundColor" -> FLinearColor(0.35f, 0.0f, 0.0f);
@@ -108,12 +109,20 @@ SmallTextSize = 8
 "ErrorReporting.ForegroundColor" -> FLinearColor::White;
 
 // Cursor icons
-"SoftwareCursor_Grab" -> FSlateImageBrush("{RootSearchDir}/Icons/cursor_grab", Icon16x16);
-"SoftwareCursor_CardinalCross" -> FSlateImageBrush("{RootSearchDir}/Icons/cursor_cardinal_cross", Icon24x24);
+"SoftwareCursor_Grab" -> FSlateImageBrush("{RootSearchDir}/Icons/cursor_grab", Icon16x16);                     // white Win hand grab icon
+"SoftwareCursor_CardinalCross" -> FSlateImageBrush("{RootSearchDir}/Icons/cursor_cardinal_cross", Icon24x24);  // 
 
 // Common icons
-"TrashCan" -> FSlateImageBrush("{RootSearchDir}/Icons/TrashCan", FVector2D(64, 64));
-"TrashCan_Small" -> FSlateImageBrush("{RootSearchDir}/Icons/TrashCan_Small", FVector2D(18, 18));
+"TrashCan" -> FSlateImageBrush("{RootSearchDir}/Icons/TrashCan", FVector2D(64, 64));             // colored grey bin icon
+"TrashCan_Small" -> FSlateImageBrush("{RootSearchDir}/Icons/TrashCan_Small", FVector2D(18, 18)); // colored grey bin icon
+"Icons.Cross" -> FSlateImageBrush("{RootSearchDir}/Icons/Cross_12x", Icon12x12);                 // white cross
+"Icons.Denied" -> FSlateImageBrush("{RootSearchDir}/Icons/denied_16x", Icon16x16);               // white cancel sign
+"Icons.Error" -> FSlateImageBrush("{RootSearchDir}/Icons/icon_error_16x", Icon16x16);            // red exclamation mark
+"Icons.Help" -> FSlateImageBrush("{RootSearchDir}/Icons/icon_help_16x", Icon16x16);              // colored blue question mark sign
+"Icons.Info" -> FSlateImageBrush("{RootSearchDir}/Icons/icon_info_16x", Icon16x16);              // colored blue "i" icon
+"Icons.Warning" -> FSlateImageBrush("{RootSearchDir}/Icons/icon_warning_16x", Icon16x16);        // colored orange "!" icon
+"Icons.Download" -> FSlateImageBrush("{RootSearchDir}/Icons/icon_Downloads_16x", Icon16x16);     // white down arrow icon
+
 
 
 // other
