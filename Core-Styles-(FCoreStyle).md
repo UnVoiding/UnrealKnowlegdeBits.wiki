@@ -162,6 +162,117 @@ SmallTextSize = 8
 		.SetNormalPadding( FMargin( 2,2,2,2 ) )
 		.SetPressedPadding( FMargin( 2,3,2,1 ) );
 
+// SComboButton and SComboBox defaults...
+"ComboButton" -> FComboButtonStyle()
+			.SetButtonStyle("Button")
+			.SetDownArrowImage(FSlateImageBrush("{RootSearchDir}/Common/ComboArrow.png", Icon8x8))                // down looking triangle
+			.SetMenuBorderBrush(FSlateBoxBrush("{RootSearchDir}/Old/Menu_Background.png", FMargin(8.0f/64.0f))) 
+			.SetMenuBorderPadding(FMargin(0.0f));
+
+"ComboBox" -> FComboBoxStyle()
+			.SetComboButtonStyle("ComboButton");
+
+// SMessageLogListing
+"MessageLogListingComboButton" -> FComboButtonStyle()
+			.SetButtonStyle(NoBorder)
+			.SetDownArrowImage(FSlateImageBrush("{RootSearchDir}/Common/ComboArrow.png", Icon8x8))
+			.SetMenuBorderBrush(FSlateNoResource())
+			.SetMenuBorderPadding(FMargin(0.0f));
+
+// SEditableComboBox defaults...
+"EditableComboBox.Add" -> FSlateImageBrush("{RootSearchDir}/Icons/PlusSymbol_12x.png", Icon12x12);          // white plus symbol
+"EditableComboBox.Delete" -> FSlateImageBrush("{RootSearchDir}/Icons/Cross_12x.png", Icon12x12);            // white diagonal cross
+"EditableComboBox.Rename" -> FSlateImageBrush("{RootSearchDir}/Icons/ellipsis_12x.png", Icon12x12);         // white squre dot ellipsis
+"EditableComboBox.Accept" -> FSlateImageBrush("{RootSearchDir}/Common/Check.png", Icon16x16);               // white check sign
+
+// SCheckBox defaults...
+"Checkbox" -> FCheckBoxStyle()
+			.SetCheckBoxType(ESlateCheckBoxType::CheckBox)
+			.SetUncheckedImage( FSlateImageBrush("{RootSearchDir}/Common/CheckBox.png", Icon16x16 ) )                     // greyish white square 
+			.SetUncheckedHoveredImage( FSlateImageBrush("{RootSearchDir}/Common/CheckBox.png", Icon16x16 ) )
+			.SetUncheckedPressedImage( FSlateImageBrush("{RootSearchDir}/Common/CheckBox_Hovered.png", Icon16x16, FLinearColor( 0.5f, 0.5f, 0.5f ) ) )  // whitish rounded square
+			.SetCheckedImage( FSlateImageBrush("{RootSearchDir}/Common/CheckBox_Checked_Hovered.png", Icon16x16 ) )       // whitish rounded square with check sign inside
+			.SetCheckedHoveredImage( FSlateImageBrush("{RootSearchDir}/Common/CheckBox_Checked_Hovered.png", Icon16x16, FLinearColor( 0.5f, 0.5f, 0.5f ) ) )
+			.SetCheckedPressedImage( FSlateImageBrush("{RootSearchDir}/Common/CheckBox_Checked.png", Icon16x16 ) )        // whitish rounded square with check sign inside
+			.SetUndeterminedImage( FSlateImageBrush("{RootSearchDir}/Common/CheckBox_Undetermined.png", Icon16x16 ) )     // whitish rounded square with cross-hatching inside
+			.SetUndeterminedHoveredImage( FSlateImageBrush("{RootSearchDir}/Common/CheckBox_Undetermined_Hovered.png", Icon16x16 ) )  // whitish rounded square with greyish cross-hatching inside
+			.SetUndeterminedPressedImage( FSlateImageBrush("{RootSearchDir}/Common/CheckBox_Undetermined_Hovered.png", Icon16x16, FLinearColor( 0.5f, 0.5f, 0.5f ) ) );
+
+/* Set images for various transparent SCheckBox states ... */
+"TransparentCheckBox" -> FCheckBoxStyle()
+			.SetCheckBoxType(ESlateCheckBoxType::ToggleButton)
+			.SetUncheckedImage( FSlateNoResource() )
+			.SetUncheckedHoveredImage( FSlateNoResource() )
+			.SetUncheckedPressedImage( FSlateNoResource() )
+			.SetCheckedImage( FSlateNoResource() )
+			.SetCheckedHoveredImage( FSlateNoResource() )
+			.SetCheckedPressedImage( FSlateNoResource() )
+			.SetUndeterminedImage( FSlateNoResource() )
+			.SetUndeterminedHoveredImage( FSlateNoResource() )
+			.SetUndeterminedPressedImage( FSlateNoResource() );
+
+/* Default Style for a toggleable button */
+"ToggleButtonCheckbox" -> FCheckBoxStyle()
+			.SetCheckBoxType(ESlateCheckBoxType::ToggleButton)
+			.SetUncheckedImage( FSlateNoResource() )
+			.SetUncheckedHoveredImage( FSlateBoxBrush("{RootSearchDir}/Common/RoundedSelection_16x.png", 4.0f/16.0f, SelectionColor ) )       // rounded white square
+			.SetUncheckedPressedImage( FSlateBoxBrush("{RootSearchDir}/Common/RoundedSelection_16x.png", 4.0f/16.0f, SelectionColor_Pressed ) )
+			.SetCheckedImage( FSlateBoxBrush("{RootSearchDir}/Common/RoundedSelection_16x.png",  4.0f/16.0f, SelectionColor_Pressed ) )
+			.SetCheckedHoveredImage( FSlateBoxBrush("{RootSearchDir}/Common/RoundedSelection_16x.png",  4.0f/16.0f, SelectionColor ) )
+			.SetCheckedPressedImage( FSlateBoxBrush("{RootSearchDir}/Common/RoundedSelection_16x.png",  4.0f/16.0f, SelectionColor_Pressed ) );;
+
+/* Style for a toggleable button that mimics the coloring and look of a Table Row */
+"ToggleButtonRowStyle" -> FCheckBoxStyle()
+			.SetCheckBoxType(ESlateCheckBoxType::ToggleButton)
+			.SetUncheckedImage(FSlateNoResource())
+			.SetUncheckedHoveredImage(FSlateImageBrush("{RootSearchDir}/Common/Selection.png", Icon8x8, SelectionColor_Inactive)) // white square
+			.SetUncheckedPressedImage(FSlateImageBrush("{RootSearchDir}/Common/Selection.png", Icon8x8, SelectionColor_Inactive))
+			.SetCheckedImage(FSlateImageBrush("{RootSearchDir}/Common/Selection.png", Icon8x8, SelectionColor))
+			.SetCheckedHoveredImage(FSlateImageBrush("{RootSearchDir}/Common/Selection.png", Icon8x8, SelectionColor))
+			.SetCheckedPressedImage(FSlateBoxBrush("{RootSearchDir}/Common/Selector.png", 4.0f / 16.0f, SelectorColor));
+
+/* A radio button is actually just a SCheckBox box with different images */
+/* Set images for various radio button (SCheckBox) states ... */
+"RadioButton" ->  FCheckBoxStyle()
+			.SetUncheckedImage( FSlateImageBrush("{RootSearchDir}/Common/RadioButton_Unselected_16x.png", Icon16x16 ) )            // grey circle
+			.SetUncheckedHoveredImage( FSlateImageBrush("{RootSearchDir}/Common/RadioButton_Unselected_16x.png", Icon16x16 ) )
+			.SetUncheckedPressedImage( FSlateImageBrush("{RootSearchDir}/Common/RadioButton_Unselected_16x.png", Icon16x16 ) )
+			.SetCheckedImage( FSlateImageBrush("{RootSearchDir}/Common/RadioButton_Selected_16x.png", Icon16x16 ) )                // white knob icon
+			.SetCheckedHoveredImage( FSlateImageBrush("{RootSearchDir}/Common/RadioButton_Selected_16x.png", Icon16x16, SelectionColor ) )
+			.SetCheckedPressedImage( FSlateImageBrush("{RootSearchDir}/Common/RadioButton_Unselected_16x.png", Icon16x16, SelectionColor_Pressed ) )
+			.SetUndeterminedImage( FSlateImageBrush("{RootSearchDir}/Common/RadioButton_Unselected_16x.png", Icon16x16 ) )
+			.SetUndeterminedHoveredImage( FSlateImageBrush("{RootSearchDir}/Common/RadioButton_Unselected_16x.png", Icon16x16, SelectionColor ) )
+			.SetUndeterminedPressedImage( FSlateImageBrush("{RootSearchDir}/Common/RadioButton_Unselected_16x.png", Icon16x16, SelectionColor_Pressed ) );
+
+// SEditableText defaults...
+FSlateBrush* SelectionBackground = new FSlateBoxBrush("{RootSearchDir}/Common/EditableTextSelectionBackground.png", FMargin(4.f/16.f));  // white square
+FSlateBrush* SelectionTarget = new FSlateBoxBrush("{RootSearchDir}/Old/DashedBorder.png", FMargin(6.0f/32.0f), FLinearColor( 0.0f, 0.0f, 0.0f, 0.75f));
+FSlateBrush* CompositionBackground = new FSlateBorderBrush("{RootSearchDir}/Old/HyperlinkDotted.png",  FMargin(0,0,0,3/16.0f));          // several white dots in a row
+
+"NormalEditableText" -> FEditableTextStyle()
+			.SetBackgroundImageSelected(*SelectionBackground)
+			.SetBackgroundImageComposing(*CompositionBackground)
+			.SetCaretImage(FSlateImageBrush("GenericWhiteBox"));
+"EditableText.SelectionBackground" -> SelectionBackground;
+"EditableText.SelectionTarget" -> SelectionTarget;
+"EditableText.CompositionBackground" -> CompositionBackground;
+
+// SEditableTextBox defaults...
+"NormalEditableTextBox" -> FEditableTextBoxStyle()
+		.SetBackgroundImageNormal( FSlateBoxBrush("{RootSearchDir}/Common/TextBox.png", FMargin(4.0f/16.0f) ) )            // rounded whitish square
+		.SetBackgroundImageHovered( FSlateBoxBrush("{RootSearchDir}/Common/TextBox_Hovered.png", FMargin(4.0f/16.0f) ) )   // rounded whitish square with white border
+		.SetBackgroundImageFocused( FSlateBoxBrush("{RootSearchDir}/Common/TextBox_Hovered.png", FMargin(4.0f/16.0f) ) )
+		.SetBackgroundImageReadOnly( FSlateBoxBrush("{RootSearchDir}/Common/TextBox_ReadOnly.png", FMargin(4.0f/16.0f) ) ) // grey square
+		.SetScrollBarStyle( ScrollBar );
+
+"DarkEditableTextBox" -> FEditableTextBoxStyle()
+		.SetBackgroundImageNormal(FSlateBoxBrush("{RootSearchDir}/Common/TextBox_Dark.png", FMargin(4.0f / 16.0f)))          // same but darker
+		.SetBackgroundImageHovered(FSlateBoxBrush("{RootSearchDir}/Common/TextBox_Hovered_Dark.png", FMargin(4.0f / 16.0f))) // same but darker
+		.SetBackgroundImageFocused(FSlateBoxBrush("{RootSearchDir}/Common/TextBox_Hovered_Dark.png", FMargin(4.0f / 16.0f)))
+		.SetBackgroundImageReadOnly(FSlateBoxBrush("{RootSearchDir}/Common/TextBox_ReadOnly.png", FMargin(4.0f / 16.0f)))
+		.SetScrollBarStyle(ScrollBar);
+
+// SSpinBox defaults...
 
 
 // other
