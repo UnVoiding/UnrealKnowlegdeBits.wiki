@@ -22,3 +22,7 @@
 * `ForegroundColor` - TBD
 * `ShowEffectWhenDisabled` - TBD
 * `FlipForRightToLeftFlowDirection` - TBD
+
+# Key Capabilities
+
+No special capabilities
