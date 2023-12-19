@@ -77,7 +77,7 @@ SNew(ContainerWidget)
     ]
 ```
 
-* `SLATE_DEFAULT_SLOT` - same as `SLATE_NAMED_SLOT` but we can omit the slot name and just use [] on the SNew result itself:
+* `SLATE_DEFAULT_SLOT` - same as `SLATE_NAMED_SLOT` but we can omit the slot name and just use `[]` on the `SNew` result itself:
 
 ```
 SNew(ContainerWidget)
