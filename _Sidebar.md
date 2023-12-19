@@ -1,2 +1,2 @@
 * [Slate Controls](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/Slate-Controls)
-  * SBorder
+  * [SBorder](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SBorder)
