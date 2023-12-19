@@ -4,8 +4,6 @@
 
 # Key Capabilities
 
-Adds the ability to:
-
 * `SetContentScale(FVector2D)` - ???
 * `SetColorAndOpacity(FLinearColor)`- the `FLinearColor` tint that will be applied to the Widget and its content
 * `SetForegroundColor(FSlateColor)` - ???
