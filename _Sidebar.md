@@ -1,5 +1,5 @@
 * [Slate Controls](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/Slate-Controls)
 
-  * SCompoundWidget
+  * [SCompoundWidget](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget)
 
   * [SBorder](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SBorder)
