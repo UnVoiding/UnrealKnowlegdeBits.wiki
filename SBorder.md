@@ -16,7 +16,7 @@
 * `Padding` - TBD
 * `BorderImage` - TBD
 * `DesiredSizeScale` - TBD
-* `BorderBackgroundColor` - TBD
+* `BorderBackgroundColor` - [FSlateColor](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/FSlateColor) of the border
 * `ShowEffectWhenDisabled` - TBD
 * `FlipForRightToLeftFlowDirection` - TBD
 
