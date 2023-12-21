@@ -5,9 +5,9 @@
 # Slate Arguments
 
 ## For inherited properties
-* `ContentScale` - sets ContentScale property of parent class [SCompoundWidget](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget)
-* `ColorAndOpacity` - sets ColorAndOpacity property of parent class [SCompoundWidget](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget)
-* `ForegroundColor` - sets ForegroundColor property of parent class [SCompoundWidget](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget)
+* `ContentScale` - sets `ContentScale` property of parent class [SCompoundWidget](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget)
+* `ColorAndOpacity` - sets `ColorAndOpacity` property of parent class [SCompoundWidget](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget)
+* `ForegroundColor` - sets `ForegroundColor` property of parent class [SCompoundWidget](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget)
 
 ## Arguments
 
