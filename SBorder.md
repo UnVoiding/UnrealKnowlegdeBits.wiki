@@ -4,24 +4,27 @@
 
 # Slate Arguments
 
+## For inherited properties
+* `ContentScale` - sets ContentScale property of parent class [SCompoundWidget](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget)
+* `ColorAndOpacity` - sets ColorAndOpacity property of parent class [SCompoundWidget](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget)
+* `ForegroundColor` - sets ForegroundColor property of parent class [SCompoundWidget](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget)
+
+## Arguments
+
 * `HAlign` - TBD
 * `VAlign` - TBD
 * `Padding` - TBD
+* `BorderImage` - TBD
+* `DesiredSizeScale` - TBD
+* `BorderBackgroundColor` - TBD
+* `ShowEffectWhenDisabled` - TBD
+* `FlipForRightToLeftFlowDirection` - TBD
 
+## Events
 * `OnMouseButtonDown` - TBD
 * `OnMouseButtonUp` - TBD
 * `OnMouseMove` - TBD
 * `OnMouseDoubleClick` - TBD
-
-* `BorderImage` - TBD
-* `ContentScale` - TBD
-* `DesiredSizeScale` - TBD
-
-* `ColorAndOpacity` - TBD
-* `BorderBackgroundColor` - TBD
-* `ForegroundColor` - TBD
-* `ShowEffectWhenDisabled` - TBD
-* `FlipForRightToLeftFlowDirection` - TBD
 
 # Key Capabilities
 
