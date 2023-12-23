@@ -6,7 +6,7 @@
 
 # Slate Arguments
 
-## For inherited properties
+## Wrappers for inherited properties
 * `ContentScale` - `FVector2D`. Sets `ContentScale` property of parent class [`SCompoundWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget)
 * `ColorAndOpacity` - `FLinearColor`. Sets `ColorAndOpacity` property of parent class [`SCompoundWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget)
 * `ForegroundColor` - [`FSlateColor`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/FSlateColor). Sets `ForegroundColor` property of parent class [`SCompoundWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget)
