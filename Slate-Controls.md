@@ -6,6 +6,10 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SPanel`
 
+* `SOverlay`
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SPanel` -> `SOverlay`
+
 * `SWindow`
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SWindow`
@@ -75,6 +79,10 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SNumericEntryBox`
 
 &nbsp;
+
+* `SImage`
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SLeafWidget` -> `SImage`
 
 * `SToolTip`
 
