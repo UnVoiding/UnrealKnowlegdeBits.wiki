@@ -30,4 +30,4 @@
 
 # Key Capabilities
 
-No special capabilities
+_No special capabilities_
