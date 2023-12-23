@@ -7,3 +7,5 @@
   * [`SSpinBox`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SSpinBox)
 
   * [`SImage`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SImage)
+
+  * [`SLeafWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SLeafWidget)
