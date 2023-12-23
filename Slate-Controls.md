@@ -12,7 +12,8 @@ SEditableText
 
 SEditableTextBox
 
-SSpinBox
+`SSpinBox<TypeName>`: `SSpinBox<float>`, `SSpinBox<int32>`
+![SSpinBox](https://i.imgur.com/cw5tnwQ.png)
 
 SSuggestionTextBox
 
