@@ -1,6 +1,8 @@
 # Overview
 
-`SBorder` - is a `SCompoundWidget` descendant that allows the programmer to create an area with some background, padding, alignment and another widget in a single child content slot
+`SBorder` - an area with some background, padding, alignment, and another widget in a single child content slot
+
+`SWidget` -> `SCompoundWidget` -> `SBorder`
 
 # Slate Arguments
 
