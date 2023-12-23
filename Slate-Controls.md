@@ -2,9 +2,11 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SBorder`
 
-* `SScrollBar`
+* `SPanel`
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SBorder` -> `SScrollBar`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SPanel`
+
+&nbsp;
 
 * `SButton`
 
@@ -22,6 +24,8 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SCheckBox`
 
+&nbsp;
+
 * `SEditableText`
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SEditableText`
@@ -29,14 +33,6 @@
 * `SEditableTextBox`
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SBorder` -> `SEditableTextBox`
-
-* `SSpinBox<NumericType>` (Most commonly: `SSpinBox<float>`, `SSpinBox<int32>`, `SSpinBox<double>`)
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SSpniBox<NumericType>`
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![SSpinBox](https://i.imgur.com/cw5tnwQ.png)
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Description: The widget for editing a numerical value. The value can be entered manually or manipulated using a mouse (drag anywhere on spin box to change the value)
 
 * `SSuggestionTextBox`
 
@@ -47,6 +43,20 @@
 * `STextBlock`
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SLeafWidget` -> `STextBlock`
+
+* `SSearchBox`
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SBorder` -> `SEditableTextBox` -> `SSearchBox`
+
+&nbsp;
+
+* `SSpinBox<NumericType>` (Most commonly: `SSpinBox<float>`, `SSpinBox<int32>`, `SSpinBox<double>`)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SSpniBox<NumericType>`
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![SSpinBox](https://i.imgur.com/cw5tnwQ.png)
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Description: The widget for editing a numerical value. The value can be entered manually or manipulated using a mouse (drag anywhere on spin box to change the value)
 
 * `SToolTip`
 
@@ -72,10 +82,6 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SExpandableArea`
 
-* `SSearchBox`
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SBorder` -> `SEditableTextBox` -> `SSearchBox`
-
 * `SSlider`
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SLeafWidget` -> `SSlider`
@@ -87,6 +93,8 @@
 * `SNumericEntryBox`
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SNumericEntryBox`
+
+&nbsp;
 
 * `SColorPicker`
 
@@ -103,6 +111,8 @@
 * `SColorGradingWheel`
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SLeafWidget` -> `SColorGradingWheel`
+
+&nbsp;
 
 * `SSplitter`
 
@@ -132,6 +142,12 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SPanel` -> `SBoxPanel` -> `SHorizontalBox` -> `SHeader`
 
+&nbsp;
+
+* `SScrollBar`
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SBorder` -> `SScrollBar`
+
 * `SScrollBox`
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SScrollBox`
@@ -139,6 +155,8 @@
 * `SScrollBorder`
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SScrollBorder`
+
+&nbsp;
 
 * `SWindow`
 
