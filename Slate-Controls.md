@@ -174,8 +174,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SDockingNode` -> `SDockingTabStack`
 
-
-
+&nbsp;
 
 * `TableView`
 
