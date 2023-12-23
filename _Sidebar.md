@@ -5,3 +5,5 @@
   * [`SBorder`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SBorder)
 
   * [`SSpinBox`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SSpinBox)
+
+  * [`SImage`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SImage)
