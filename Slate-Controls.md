@@ -14,7 +14,7 @@
 
 * `SSpinBox<NumericType>` (Most commonly: `SSpinBox<float>`, `SSpinBox<int32>`, `SSpinBox<double>`)
 
-*![SSpinBox](https://i.imgur.com/cw5tnwQ.png)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![SSpinBox](https://i.imgur.com/cw5tnwQ.png)
 
 * `SSuggestionTextBox`
 
