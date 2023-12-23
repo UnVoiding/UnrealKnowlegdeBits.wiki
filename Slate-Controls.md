@@ -6,6 +6,10 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SPanel`
 
+* `SWindow`
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SWindow`
+
 &nbsp;
 
 * `SButton`
@@ -15,6 +19,7 @@
 * `SComboButton`
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SPanel` -> `SMenuAnchor` -> `SComboButton`
+
 
 * `SEditableComboBox<OptionType>`
 
@@ -118,9 +123,6 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SPanel` -> `SSplitter`
 
-* `SExpandableButton`
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SBorder` -> `SExpandableButton`
 
 * `SBreadcrumbTrail`
 
@@ -157,10 +159,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SScrollBorder`
 
 &nbsp;
-
-* `SWindow`
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SWindow`
 
 * `SDockTab`
 
