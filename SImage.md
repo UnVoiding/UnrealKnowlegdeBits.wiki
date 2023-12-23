@@ -2,6 +2,8 @@
 
 `SImage` - a widget for displaying an image
 
+`SWidget` -> `SLeafWidget` -> `SImage`
+
 # Slate Arguments
 
 ## For inherited properties
