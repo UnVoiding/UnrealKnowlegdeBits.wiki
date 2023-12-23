@@ -6,7 +6,7 @@
 
 # Slate Arguments
 
-_No arguments_
+_No Slate arguments_
 
 # Key Capabilities
 
