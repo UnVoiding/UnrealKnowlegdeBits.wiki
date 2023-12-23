@@ -6,7 +6,7 @@
 
 # Slate Arguments
 
-## For inherited properties
+## Wrappers for inherited properties
 --
 
 ## Arguments
