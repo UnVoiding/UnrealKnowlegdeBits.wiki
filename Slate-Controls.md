@@ -18,6 +18,8 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![SSpinBox](https://i.imgur.com/cw5tnwQ.png)
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Description: The widget for editing a numerical value. The value can be entered manually or manipulated using a mouse (drag anywhere on spin box to change the value)
+
 * `SSuggestionTextBox`
 
 * `STextBlock`
