@@ -5,18 +5,18 @@
 # Slate Arguments
 
 ## For inherited properties
-* `ContentScale` - sets `ContentScale` property of parent class [SCompoundWidget](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget)
-* `ColorAndOpacity` - sets `ColorAndOpacity` property of parent class [SCompoundWidget](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget)
-* `ForegroundColor` - sets `ForegroundColor` property of parent class [SCompoundWidget](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget)
+* `ContentScale` - `FVector2D`. Sets `ContentScale` property of parent class [SCompoundWidget](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget)
+* `ColorAndOpacity` - `FLinearColor`. Sets `ColorAndOpacity` property of parent class [SCompoundWidget](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget)
+* `ForegroundColor` - [`FSlateColor`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/FSlateColor). Sets `ForegroundColor` property of parent class [SCompoundWidget](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget)
 
 ## Arguments
 
-* `HAlign` - TBD
+* `HAlign` - horizontal alignment of Slate Widget's 
 * `VAlign` - TBD
-* `Padding` - TBD
+* `Padding` - the padding of 
 * `BorderImage` - TBD
-* `DesiredSizeScale` - TBD
-* `BorderBackgroundColor` - [FSlateColor](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/FSlateColor) of the border
+* `DesiredSizeScale` - allows to apply multiplier this Slate Widget's (SBorder) desired size
+* `BorderBackgroundColor` - [`FSlateColor`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/FSlateColor) of the border
 * `ShowEffectWhenDisabled` - TBD
 * `FlipForRightToLeftFlowDirection` - TBD
 
