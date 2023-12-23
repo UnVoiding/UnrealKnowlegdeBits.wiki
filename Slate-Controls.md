@@ -1,8 +1,14 @@
 * `SScrollBar`
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SBorder` -> `SScrollBar`
+
 * `SButton`
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SBorder` -> `SButton`
+
 * `SComboButton`
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SPanel` -> `SMenuAnchor` -> `SComboButton`
 
 * `SEditableComboBox`
 
