@@ -1,7 +1,7 @@
 * [Slate Controls](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/Slate-Controls)
 
-  * [SCompoundWidget](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget)
+  * [`SCompoundWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget)
 
-  * [SBorder](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SBorder)
+  * [`SBorder`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SBorder)
 
   * [`SSpinBox`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SSpinBox)
