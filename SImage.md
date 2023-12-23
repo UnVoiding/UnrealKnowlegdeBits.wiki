@@ -7,7 +7,7 @@
 # Slate Arguments
 
 ## Wrappers for inherited properties
---
+_No wrappers_
 
 ## Arguments
 
@@ -20,4 +20,4 @@
 
 # Key Capabilities
 
-No special capabilities
+_No special capabilities_
