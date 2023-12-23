@@ -20,6 +20,13 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SPanel` -> `SMenuAnchor` -> `SComboButton`
 
+* `SExpandableButton`
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SBorder` -> `SExpandableButton`
+
+* `SHyperlink`
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SBorder` -> `SButton` -> `SHyperlink`
 
 * `SEditableComboBox<OptionType>`
 
@@ -31,6 +38,10 @@
 
 &nbsp;
 
+* `STextBlock`
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SLeafWidget` -> `STextBlock`
+
 * `SEditableText`
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SEditableText`
@@ -39,19 +50,15 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SBorder` -> `SEditableTextBox`
 
+* `SSearchBox`
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SBorder` -> `SEditableTextBox` -> `SSearchBox`
+
 * `SSuggestionTextBox`
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SSuggestionTextBox`
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Description: Implements an editable text box that can show auto-complete histories and suggestions lists
-
-* `STextBlock`
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SLeafWidget` -> `STextBlock`
-
-* `SSearchBox`
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SBorder` -> `SEditableTextBox` -> `SSearchBox`
 
 &nbsp;
 
@@ -61,15 +68,17 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![SSpinBox](https://i.imgur.com/cw5tnwQ.png)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Description: The widget for editing a numerical value. The value can be entered manually or manipulated using a mouse (drag anywhere on spin box to change the value)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Description: The widget for editing a numerical value. The value can be entered manually or manipulated using a mouse (drag anywhere on a spin box to change the value)
+
+* `SNumericEntryBox`
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SNumericEntryBox`
+
+&nbsp;
 
 * `SToolTip`
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SToolTip`
-
-* `SHyperlink`
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SBorder` -> `SButton` -> `SHyperlink`
 
 * `SProgressBar`
 
@@ -95,34 +104,9 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SVolumeControl`
 
-* `SNumericEntryBox`
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SNumericEntryBox`
-
-&nbsp;
-
-* `SColorPicker`
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SColorPicker`
-
-* `SColorSpectrum`
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SLeafWidget` -> `SColorSpectrum`
-
-* `SColorWheel`
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SLeafWidget` -> `SColorWheel`
-
-* `SColorGradingWheel`
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SLeafWidget` -> `SColorGradingWheel`
-
-&nbsp;
-
 * `SSplitter`
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SPanel` -> `SSplitter`
-
 
 * `SBreadcrumbTrail`
 
@@ -143,6 +127,24 @@
 * `SHeader`
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SPanel` -> `SBoxPanel` -> `SHorizontalBox` -> `SHeader`
+
+&nbsp;
+
+* `SColorPicker`
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SColorPicker`
+
+* `SColorSpectrum`
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SLeafWidget` -> `SColorSpectrum`
+
+* `SColorWheel`
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SLeafWidget` -> `SColorWheel`
+
+* `SColorGradingWheel`
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SLeafWidget` -> `SColorGradingWheel`
 
 &nbsp;
 
