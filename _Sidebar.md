@@ -1,11 +1,18 @@
 * [Slate Controls](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/Slate-Controls)
+  * [`SWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SWidget)
 
-  * [`SCompoundWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget)
+    * [`SCompoundWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget)
 
-  * [`SBorder`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SBorder)
+      * [`SBorder`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SBorder)
 
-  * [`SSpinBox`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SSpinBox)
+      * [`SSpinBox`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SSpinBox)
 
-  * [`SImage`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SImage)
+    * [`SLeafWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SLeafWidget)
 
-  * [`SLeafWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SLeafWidget)
+      * [`SImage`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SImage)
+
+    * `SPanel` 
+
+
+
+
