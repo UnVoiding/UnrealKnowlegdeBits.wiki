@@ -24,7 +24,7 @@ These arguments are:
 
 * `ForceVolatile` - `bool`
 
-* `Clipping` - `EWidgetClipping`
+* `Clipping` - [`EWidgetClipping`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/EWidgetClipping). The rules for clipping of contents of this widget.
 
 * `FlowDirectionPreference` - `EWidgetClipping`
 
