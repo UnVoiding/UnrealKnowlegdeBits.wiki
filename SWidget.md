@@ -2,41 +2,43 @@
 
 `SWidget` - an abstract widget base class. The base of the Slate Widget hierarchy.
 
-`SWidget` -> `SCompoundWidget` -> `SSpniBox<NumericType>`
+`TSharedFromThis<SWidget>`&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;->
+
+`FSlateControlledConstruction` -> [`SWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SWidget)
 
 # Slate Arguments
 
-_No arguments_. But some common arguments are always declared by using `SLATE_BEGIN_ARGS` (`FArguments` created by the macro derives from `FSlateBaseNamedArgs`). These arguments are used in `SWidget::Construct` to initialize respective properties of `SWidget`
+_No arguments_. But some common arguments are always declared by using `SLATE_BEGIN_ARGS` (`FArguments` inner class created by the macro derives from `FSlateBaseNamedArgs`). These arguments are used in `SWidget::SWidgetConstruct` to initialize respective properties of `SWidget`
 
 These arguments are:
 
 * `ToolTipText` - `FText`. TBD
 
-* `ToolTip` - `TSharedPtr<IToolTip>`. 
+* `ToolTip` - `TSharedPtr<IToolTip>`. TBD
 
-* `Cursor` - `EMouseCursor::Type`
+* `Cursor` - `EMouseCursor::Type`. TBD
 
-* `IsEnabled` - `bool`
+* `IsEnabled` - `bool`. TBD
 
-* `Visibility` - `EVisibility`
+* `Visibility` - `EVisibility`. TBD
 
-* `RenderOpacity` - `float`
+* `RenderOpacity` - `float`. TBD
 
-* `ForceVolatile` - `bool`
+* `ForceVolatile` - `bool`. TBD
 
 * `Clipping` - [`EWidgetClipping`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/EWidgetClipping). The rules for clipping of contents of this widget.
 
-* `FlowDirectionPreference` - `EWidgetClipping`
+* `FlowDirectionPreference` - `EWidgetClipping`. TBD
 
-* `RenderTransform` - `FSlateRenderTransform`
+* `RenderTransform` - `FSlateRenderTransform`. TBD
 
-* `RenderTransformPivot` - `FVector2D`
+* `RenderTransformPivot` - `FVector2D`. TBD
 
-* `Tag` - `FName`
+* `Tag` - `FName`. TBD
 
-* `AccessibleParams` - `FAccessibleWidgetData`
+* `AccessibleParams` - `FAccessibleWidgetData`. TBD
 
-* `AccessibleText` - `FText`
+* `AccessibleText` - `FText`. TBD
 
 # Key Capabilities
 
