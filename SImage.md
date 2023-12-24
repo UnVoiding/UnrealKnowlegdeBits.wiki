@@ -2,7 +2,7 @@
 
 `SImage` - a widget for displaying an image
 
-`SWidget` -> `SLeafWidget` -> `SImage`
+[`SWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SWidget) -> [`SLeafWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SLeafWidget) -> [`SImage`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SImage)
 
 # Slate Arguments
 
