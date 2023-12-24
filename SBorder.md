@@ -2,7 +2,7 @@
 
 `SBorder` - an area with some background, padding, alignment, and another widget in a single child content slot
 
-`SWidget` -> `SCompoundWidget` -> `SBorder`
+[`SWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SWidget) -> [`SCompoundWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget) -> [`SBorder`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SBorder)
 
 # Slate Arguments
 
