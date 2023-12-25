@@ -12,13 +12,13 @@ _No arguments_. But some common arguments are always declared by using `SLATE_BE
 
 These arguments are:
 
-* `ToolTipText` - `FText`. TBD
+* `ToolTipText` - `FText`. The tooltip is shown at the cursor position when the mouse is hovered over the widget. By default, it is shown in a small white window.
 
-* `ToolTip` - `TSharedPtr<IToolTip>`. TBD
+* `ToolTip` - `TSharedPtr<IToolTip>`. This allows to set a `IToolTip` derived class such as `SToolTip` as a widget for displaying the tooltip.
 
-* `Cursor` - `EMouseCursor::Type`. TBD
+* `Cursor` - `EMouseCursor::Type`. The cursor to use when hovering over this widget. The number of cursors is predefined and limited. But you can associate one of the cursors from the enum to a Widget Blueprint in Project Settings (Edit -> Project Settings -> Software Cursors). This allows to substitute a specific type of cursor from for example `EMouseCursor::Default` or `EMouseCursor::Hand` to a user-specified Widget Blueprint.
 
-* `IsEnabled` - `bool`. TBD
+* `IsEnabled` - `bool`. Is this Widget enabled? This means that the disabled widget will be visible with a special darkening effect and will be NOT interactable.
 
 * `Visibility` - `EVisibility`. TBD
 
