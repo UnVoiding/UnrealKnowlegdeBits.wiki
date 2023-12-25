@@ -20,21 +20,21 @@ These arguments are:
 
 * `IsEnabled` - `bool`. Is this Widget enabled? This means that the disabled widget will be visible with a special darkening effect and will be NOT interactable.
 
-* `Visibility` - `EVisibility`. TBD
+* `Visibility` - [`EVisibility`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/EVisibility). Manages this widget's visibility and hit-test-ability
 
-* `RenderOpacity` - `float`. TBD
+* `RenderOpacity` - `float`. Regulates the opacity of this widget and its children.
 
-* `ForceVolatile` - `bool`. TBD
+* `ForceVolatile` - `bool`. Should this widget always appear as volatile for any layout caching host widget.  A volatile widget's geometry and layout data will never be cached, and neither will any children.
 
 * `Clipping` - [`EWidgetClipping`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/EWidgetClipping). The rules for clipping of contents of this widget.
 
 * `FlowDirectionPreference` - `EWidgetClipping`. TBD
 
-* `RenderTransform` - `FSlateRenderTransform`. TBD
+* `RenderTransform` - `FSlateRenderTransform`. Additional render transform can be applied after the layouting of the widget. Render transformations do not affect the layouting of the widget in any way. The widgets can be translated, rotated, scaled, and sheared. All the transformations happen around the `RenderTransformPivot`.
 
-* `RenderTransformPivot` - `FVector2D`. TBD
+* `RenderTransformPivot` - `FVector2D`. The pivot to apply `RenderTransform` around.
 
-* `Tag` - `FName`. TBD
+* `Tag` - `FName`. A single tag can be associated with the SWidget
 
 * `AccessibleParams` - `FAccessibleWidgetData`. TBD
 
