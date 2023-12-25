@@ -11,7 +11,7 @@
 
       * [`SImage`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SImage)
 
-    * `SPanel` 
+    * [`SPanel`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SPanel)
 
 
 
