@@ -1,4 +1,4 @@
-`EVisibility` - is a **`struct`** wrapper over the inner to that `struct` bit `enum`. It determines widget visibility and hit-test-ability.
+`EVisibility` - is a **`struct`** wrapper over the inner to that `struct` bit `enum`. It determines widget's and its children's **visibility** and **hit-test-ability**.
 
 * Visible - **Visible** and **hit-testable** (can interact with cursor). Default value.
 * Collapsed - **NOT visible** and **NOT hit-testable**. Takes up NO space in the layout.
