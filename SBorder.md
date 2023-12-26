@@ -32,4 +32,4 @@ UMG Widget: `UBorder`
 
 # Key Capabilities
 
-No special capabilities. Except for the ability to set argument values after widget construction
+_No special capabilities. Except for the ability to set argument values after widget construction_
