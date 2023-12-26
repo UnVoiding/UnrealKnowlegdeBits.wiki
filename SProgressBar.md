@@ -6,9 +6,9 @@ _Regular_ mode is when the completion progress of operation is displayed by fill
 
 ![SProgressBar](https://i.imgur.com/pURciDe.png)
 
-_Marquee_ mode is a mode when we cannot determine the percentage of how complete the action is. We just want to show that the action is in progress. That is achieved by scrolling some image along the bar to show indefinitite progress.
+_Marquee_ mode is a mode when we cannot determine the percentage of how complete the action is. We just want to show that the action is in progress. That is achieved by scrolling some image along the bar to show indefinite progress.
 
-To enable marquee mode you need to set `Percent` argument default value `TOptional<float>()` meaning that percent is undeterminate.
+To enable _marquee_ mode you need to set `Percent` argument default value `TOptional<float>()` meaning that the percent is indeterminate.
 
 ![SProgressBar (marquee type)](https://i.imgur.com/R7J4Gay.gif)
 
@@ -23,13 +23,13 @@ _No wrappers. (`SLeafWidget` has no properties to wrap)_
 
 * `Style` - `FProgressBarStyle`. The style object - the collection of progress bar style data: `FSlateBrush BackgroundImage`, `FSlateBrush FillImage`, `FSlateBrush MarqueeImage`
 * `BarFillType` - `EProgressBarFillType::Type (LeftToRight, RightToLeft, FillFromCenter, TopToBottom, BottomToTop)`. 
-* `Percent` - `TOptional<float>`. Progress Bar fill percentage. 
+* `Percent` - `TOptional<float>`. Progress Bar fill percentage. To enable _marquee_ mode you need to set `Percent` argument default value `TOptional<float>()` meaning that the percent is indeterminate.
 * `FillColorAndOpacity` - `FSlateColor`. The tint color of the filled space of the progress bar
-* `BorderPadding` - `FVector2D`. Negative values s
-* `BackgroundImage` - `FSlateBrush`.
-* `FillImage` - `FSlateBrush`.
-* `MarqueeImage` - `FSlateBrush`.
-* `RefreshRate` - `float`.
+* `BorderPadding` - `FVector2D`. Padding affects the filled part of the progress bar. Negative values for `y` are ignored. Negative values for `x` are honored but the filled part will never be visible outside of the `SProgressBar` regardless of the Widget's `Clipping` settings.
+* `BackgroundImage` - `FSlateBrush`. Background image (unfilled space) of the progress bar.
+* `FillImage` - `FSlateBrush`. Image of the filled space of the progress bar. The image will be stretched to fill the progress bar. The percentage will reveal more and more parts of the image.,
+* `MarqueeImage` - `FSlateBrush`. Image to scroll along the progress bar in _marquee_ mode.
+* `RefreshRate` - `float`. The slowest that this widget can tick when in slate sleep mode.
 
 ## Events
 * `OnMouseButtonDown` - when the mouse is pressed in the widget
