@@ -90,6 +90,12 @@
 
 * `SProgressBar`
 
+![SProgressBar](https://i.imgur.com/pURciDe.png)
+
+SProgressBar (with marquee enabled)
+
+![SProgressBar (marquee type)](https://i.imgur.com/R7J4Gay.gif)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SLeafWidget` -> `SProgressBar`
 
 * `SThrobber`
