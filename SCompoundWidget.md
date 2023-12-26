@@ -8,6 +8,6 @@ _No arguments_
 
 # Key Capabilities
 
-* `SetContentScale(FVector2D)` - ???
-* `SetColorAndOpacity(FLinearColor)`- the `FLinearColor` tint that will be applied to the Widget and its content
-* `SetForegroundColor(FSlateColor)` - ???
+* `SetContentScale(FVector2D)` - The content will be scaled by that factor. The layout will be still calculated for unscaled content.
+* `SetColorAndOpacity(FLinearColor)`- the `FLinearColor` tint that will be applied to the Widget and its content.
+* `SetForegroundColor(FSlateColor)` - TBD
