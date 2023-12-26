@@ -2,11 +2,11 @@
 
 `SProgressBar` - a widget for displaying the progress of some action. Can display progress in _regular_ or _marquee_ mode. 
 
-_Regular_ mode is when the completion progress of operation is displayed by filling the bar with some image or color: the more it is filled in the more closer to completion the action is. 
+* _Regular_ mode is when the completion progress of operation is displayed by filling the bar with some image or color: the more it is filled in the more closer to completion the action is. 
 
 ![SProgressBar](https://i.imgur.com/pURciDe.png)
 
-_Marquee_ mode is a mode when we cannot determine the percentage of how complete the action is. We just want to show that the action is in progress. That is achieved by scrolling some image along the bar to show indefinite progress.
+* _Marquee_ mode is a mode when we cannot determine the percentage of how complete the action is. We just want to show that the action is in progress. That is achieved by scrolling some image along the bar to show indefinite progress.
 
 To enable _marquee_ mode you need to set `Percent` argument default value `TOptional<float>()` meaning that the percent is indeterminate.
 
