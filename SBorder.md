@@ -29,7 +29,3 @@ UMG Widget: `UBorder`
 * `OnMouseButtonUp` - TBD
 * `OnMouseMove` - TBD
 * `OnMouseDoubleClick` - TBD
-
-# Key Capabilities
-
-_No special capabilities. Except for the ability to set argument values after widget construction_
