@@ -11,7 +11,7 @@ UMG widget: `UThrobber` (simple wrapper)
 # Slate Arguments
 
 ## Wrappers for inherited properties
-_No wrappers. (`SLeafWidget` has no properties to wrap)_
+_No wrappers._
 
 ## Arguments
 
