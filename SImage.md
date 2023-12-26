@@ -17,7 +17,3 @@ _No wrappers_
 
 ## Events
 * `OnMouseButtonDown` - when the mouse is pressed in the widget
-
-# Key Capabilities
-
-_No special capabilities_
