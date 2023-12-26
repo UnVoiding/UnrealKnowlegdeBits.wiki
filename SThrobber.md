@@ -17,7 +17,7 @@ _No wrappers. (`SLeafWidget` has no properties to wrap)_
 
 * `PieceImage` - `FSlateBrush`. The image will be used instead of the dot.
 * `NumPieces` - `int32`. The number of dots.
-* `Animate` - `EAnimation`. Type of animation stored in bit enum value. Can be `Vertical`, `Horizontal` and `Opacity`
+* `Animate` - `EAnimation`. Type of animation stored in bit enum value. Can be `Vertical`, `Horizontal` and `Opacity` or combination thereof
 
 ## Events
 _No events_
