@@ -2,6 +2,8 @@
 
 `SBorder` - an area with some background, padding, alignment, and another widget in a single child content slot
 
+UMG Widget: `UBorder`
+
 [`SWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SWidget) -> [`SCompoundWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget) -> [`SBorder`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SBorder)
 
 # Slate Arguments
@@ -30,4 +32,4 @@
 
 # Key Capabilities
 
-_No special capabilities_
+No special capabilities. Except for the ability to set argument values after widget construction
