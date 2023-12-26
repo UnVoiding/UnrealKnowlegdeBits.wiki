@@ -2,9 +2,9 @@
 
 `SThrobber` - a widget for displaying the progress of some action. By default looks like several dots fading in and out.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![SThrobber](https://i.imgur.com/7cXkRh5.gif)
+![SThrobber](https://i.imgur.com/gnvmLTz.gif)
 
-[`SWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SWidget) -> [`SCompoundWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget) -> [`SProgressBar`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SProgressBar)
+[`SWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SWidget) -> [`SCompoundWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget) -> [`SProgressBar`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SThrobber)
 
 # Slate Arguments
 
