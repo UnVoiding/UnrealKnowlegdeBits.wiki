@@ -9,6 +9,8 @@
 
       * [`SThrobber`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SThrobber)
 
+      * [`SCircularThrobber`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCircularThrobber)
+
     * [`SLeafWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SLeafWidget)
 
       * [`SImage`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SImage)
