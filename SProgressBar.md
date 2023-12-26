@@ -2,7 +2,7 @@
 
 `SProgressBar` - a widget for displaying the progress of some action. Can display progress in _regular_ or _marquee_ mode. 
 
-UMG Widget: UProgressBar (simple wrapper)
+UMG Widget: `UProgressBar` (simple wrapper)
 
 * _Regular_ mode is when the completion progress of operation is displayed by filling the bar with some image or color: the more it is filled in the more closer to completion the action is. 
 
