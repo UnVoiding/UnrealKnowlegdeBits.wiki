@@ -68,7 +68,7 @@
 
 * [`SSpinBox<NumericType>`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SSpinBox) (Most commonly: `SSpinBox<float>`, `SSpinBox<int32>`, `SSpinBox<double>`)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SSpniBox<NumericType>`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`SWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SWidget) -> [`SCompoundWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget) -> [`SSpinBox<NumericType>`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SSpinBox)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![SSpinBox](https://i.imgur.com/cw5tnwQ.png)
 
@@ -88,15 +88,15 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SToolTip`
 
-* `SProgressBar`
+* [`SProgressBar`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SProgressBar)
 
-![SProgressBar](https://i.imgur.com/pURciDe.png)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`SWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SWidget) -> [`SLeafWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SLeafWidget) -> [`SProgressBar`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SProgressBar)
 
-SProgressBar (with marquee enabled)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![SProgressBar](https://i.imgur.com/pURciDe.png)
 
-![SProgressBar (marquee type)](https://i.imgur.com/R7J4Gay.gif)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SProgressBar (with marquee enabled)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SLeafWidget` -> `SProgressBar`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![SProgressBar (marquee type)](https://i.imgur.com/R7J4Gay.gif)
 
 * `SThrobber`
 
