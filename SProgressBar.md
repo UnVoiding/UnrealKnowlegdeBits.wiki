@@ -32,7 +32,7 @@ _No wrappers. (`SLeafWidget` has no properties to wrap)_
 * `RefreshRate` - `float`. The slowest that this widget can tick when in slate sleep mode.
 
 ## Events
-* `OnMouseButtonDown` - when the mouse is pressed in the widget
+_No events_
 
 # Key Capabilities
 
