@@ -94,7 +94,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![SProgressBar](https://i.imgur.com/pURciDe.png)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;SProgressBar (with marquee enabled)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SProgressBar` (with marquee enabled)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![SProgressBar (marquee type)](https://i.imgur.com/R7J4Gay.gif)
 
