@@ -1,4 +1,4 @@
-* [Slate Widgets](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/Slate-Controls)
+* [Slate Widgets](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/Slate-Widgets)
   * [`SWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SWidget)
 
     * [`SCompoundWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget)
