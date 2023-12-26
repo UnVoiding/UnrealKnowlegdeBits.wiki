@@ -11,7 +11,7 @@
 
       * [`SImage`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SImage)
       
-      * [`SLeafWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SProgressBar)
+      * [`SProgressBar`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SProgressBar)
 
     * [`SPanel`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SPanel)
 
