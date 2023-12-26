@@ -21,7 +21,3 @@ _No wrappers. (`SLeafWidget` has no properties to wrap)_
 
 ## Events
 _No events_
-
-# Key Capabilities
-
-_No special capabilities. Except for the ability to set argument values after widget construction_
