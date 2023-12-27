@@ -134,7 +134,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SBorder` -> `SSeparator`
 
-* `SHeader`
+* `SHeader` - rubbish
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SPanel` -> `SBoxPanel` -> `SHorizontalBox` -> `SHeader`
 
