@@ -18,7 +18,8 @@
       * [`SProgressBar`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SProgressBar)
 
     * [`SPanel`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SPanel)
-
+      
+      * [`SSplitter`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SSplitter)
 
 
 
