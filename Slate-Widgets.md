@@ -98,13 +98,13 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![SProgressBar (marquee type)](https://i.imgur.com/R7J4Gay.gif)
 
-* `SThrobber`
+* [`SThrobber`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SThrobber)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SThrobbrer`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`SWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SWidget) -> [`SCompoundWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCompoundWidget) -> [`SThrobber`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SThrobber)
 
-* `SCircularThrobber`
+* [`SCircularThrobber`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCircularThrobber)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SLeafWidget` -> `SCircularThrobbrer`
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[`SWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SWidget) -> [`SLeafWidget`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SLeafWidget) -> [`SCircularThrobber`](https://github.com/UnVoiding/UnrealKnowlegdeBits/wiki/SCircularThrobber)
 
 * `SExpandableArea`
 
