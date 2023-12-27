@@ -1,6 +1,6 @@
 # Overview
 
-`SSplitter` - 
+`SSplitter` - TBD
 
 UMG Widget: _No analogue_
 
