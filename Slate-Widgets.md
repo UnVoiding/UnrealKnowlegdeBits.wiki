@@ -126,10 +126,6 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SBreadcrumbTrail`
 
-* `SWizard`
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SWizard`
-
 * `SNotificationList`
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`SWidget` -> `SCompoundWidget` -> `SNotificationList`
